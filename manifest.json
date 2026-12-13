@@ -1,0 +1,13 @@
+{
+  "name": "أمان AI - نظام الأمان الذكي",
+  "short_name": "أمان AI",
+  "description": "نظام ذكي لاكتشاف رسائل الاحتيال والتصيد الإلكتروني",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1735",
+  "theme_color": "#0b1735",
+  "lang": "ar",
+  "dir": "rtl"
+}
